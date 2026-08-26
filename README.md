@@ -50,18 +50,6 @@ On stable, due to limitations, any top-level, non-error diagnostics are
 emitted as errors. This will abort compilation. To avoid this, you may want
 to `cfg`-gate emitting non-error diagnostics to nightly.
 
-### Colors
-
-By default, error messages are colored on stable. To disable, disable
-default features:
-
-```toml
-[dependencies]
-proc-macro2-diagnostics = { version = "0.10", default-features = false }
-```
-
-The compiler always colors diagnostics on nightly.
-
 ## License
 
 Licensed under either of the following, at your option:
